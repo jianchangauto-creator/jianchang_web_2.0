@@ -126,14 +126,9 @@
       <p style="font-size:13px; color:var(--gray);">週一至週五 08:00–17:30</p>
     </div>
 
-    <!-- Ragic Form -->
-    <div>
-      <iframe
-        title="Ragic embedded form"
-        src="https://ap5.ragic.com/Jianchangauto/forms5/3?webview&webaction=form&ver=new&dfCheckbox"
-        sandbox="allow-modals allow-forms allow-popups allow-scripts allow-same-origin allow-downloads"
-        style="border:1px solid var(--border); border-radius:18px; overflow-x:hidden; overflow-y:hidden; height:800px; width:100%;">
-      </iframe>
+    <!-- 詢價表單：送出後寄信到公司信箱（2026-12-31 取代 Ragic 嵌入表單） -->
+    <div style="position:relative">
+      <div id="rfq-root" data-lang="zh"><p>表單載入中…沒有出現的話，請直接寄信到 <a href="mailto:jianchangauto@jianchangauto.com">jianchangauto@jianchangauto.com</a>。</p></div>
     </div>
   </div>
 </section>
@@ -166,5 +161,6 @@
   © 2025 建昶精機有限公司 JIAN CHANG PRECISION MACHINE CO., LTD. All rights reserved.
 </div>
 
+<script src="rfq-form.js"></script>
 </body>
 </html>

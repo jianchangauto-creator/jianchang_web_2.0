@@ -111,13 +111,9 @@
       <p style="font-size:13px; color:var(--gray);">Mon–Fri 08:00–17:30 (UTC+8)</p>
     </div>
 
-    <div>
-      <iframe
-        title="RFQ Form"
-        src="https://ap5.ragic.com/Jianchangauto/forms5/3?webview&webaction=form&ver=new&dfCheckbox"
-        sandbox="allow-modals allow-forms allow-popups allow-scripts allow-same-origin allow-downloads"
-        style="border:1px solid var(--border); border-radius:18px; overflow-x:hidden; overflow-y:hidden; height:800px; width:100%;">
-      </iframe>
+    <!-- RFQ form: sends an e-mail to the company mailbox (2026-12-31, replaces the Ragic embedded form) -->
+    <div style="position:relative">
+      <div id="rfq-root" data-lang="en"><p>Loading form… If it does not appear, please email <a href="mailto:jianchangauto@jianchangauto.com">jianchangauto@jianchangauto.com</a>.</p></div>
     </div>
   </div>
 </section>
@@ -149,5 +145,6 @@
   © 2025 JIAN CHANG PRECISION MACHINE CO., LTD. All rights reserved.
 </div>
 
+<script src="../rfq-form.js"></script>
 </body>
 </html>
