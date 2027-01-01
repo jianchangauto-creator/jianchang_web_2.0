@@ -160,4 +160,9 @@
     <priority>0.5</priority>
   </url>
 
+  <url>
+    <loc>https://www.jianchangauto.com/suppliers.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
 </urlset>
